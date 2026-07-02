@@ -1,0 +1,3 @@
+# Build artefacts and OS cruft
+graphify-out/
+.DS_Store
